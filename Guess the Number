@@ -1,0 +1,20 @@
+A simple **Java console game** where the computer picks a random number, and the player tries to guess it.  
+Made as part of an **Internpe Internship Task**.
+
+---
+
+## 📌 Features
+- Generates a random number between **1 and 100**
+- Gives feedback — **Too Low** or **Too High**
+- Tracks the **number of attempts**
+- Option to **play again**
+- Exit anytime by typing `exit`
+
+---
+
+## 🖥️ How to Run
+
+### 1. Using Command Line
+```bash
+javac GuessNumber.java
+java GuessNumber
